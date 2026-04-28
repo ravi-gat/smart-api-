@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+.env
+.env.*
+
+*.log
+
+node_modules/
+dist/
+build/
+.vite-cache/
+
+.DS_Store
+Thumbs.db
