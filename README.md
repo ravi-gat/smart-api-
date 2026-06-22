@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart API Rate Limit Allocation System
 
 Production-grade full-stack system that dynamically allocates API capacity by user tier, API priority, simulated server load, burst behavior, and a lightweight traffic-pressure predictor.
@@ -184,3 +185,7 @@ The response also includes:
 ```text
 Retry-After: 1
 ```
+=======
+# smart-api-
+A scalable REST API built with modern backend technologies, featuring secure authentication, efficient data processing, and production-ready architecture.
+>>>>>>> a5ffe8092ebc7eb531ba3e80d50d0f60bd314f5a
